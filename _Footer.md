@@ -1,1 +1,1 @@
-![https://github.com/thehackingsage/hacktronian.gitcd](https://github.com/thehackingsage/hacktronian.gitcd)
+https://github.com/thehackingsage/hacktronian.gitcd
